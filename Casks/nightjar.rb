@@ -1,9 +1,9 @@
 cask "nightjar" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "7.3.0"
-  sha256 arm:   "813535664e3d3176368a41bf84b6a63a25342a08fa59350ce28cd0339db35074",
-         intel: "eade2b46ac563c5897d739aa264772a7f987ec31666194308712c5c349671542"
+  version "7.3.1"
+  sha256 arm:   "80668152810e73c7479cb0812bb41ceaca6c7ea049e2e8667020ccdbd61dbbba",
+         intel: "587a0721e911f5e007b95c5aa1e5e051b22bc9c61bc33bb88ae56927681ff720"
 
   url "https://github.com/RamazanKara/nightjar/releases/download/v#{version}/nightjar-desktop-#{version}-macos-#{arch}.zip"
   name "Nightjar"
