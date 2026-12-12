@@ -1,11 +1,8 @@
 cask "nightjar" do
-  arch arm: "arm64", intel: "x86_64"
+  version "7.8.4"
+  sha256 "098d0759639c3b6916b6536a549895194cf9a3d89dbbf49df5e004d1232dd0ef"
 
-  version "7.3.1"
-  sha256 arm:   "80668152810e73c7479cb0812bb41ceaca6c7ea049e2e8667020ccdbd61dbbba",
-         intel: "587a0721e911f5e007b95c5aa1e5e051b22bc9c61bc33bb88ae56927681ff720"
-
-  url "https://github.com/RamazanKara/nightjar/releases/download/v#{version}/nightjar-desktop-#{version}-macos-#{arch}.zip"
+  url "https://github.com/RamazanKara/nightjar/releases/download/v#{version}/nightjar-desktop-#{version}-macos-universal.dmg"
   name "Nightjar"
   desc "Moonlight-protocol game-streaming client"
   homepage "https://github.com/RamazanKara/nightjar"
@@ -15,6 +12,8 @@ cask "nightjar" do
     strategy :github_latest
   end
 
+  # Nightjar's own Update now replaces the app in place.
+  auto_updates true
   depends_on macos: ">= :ventura"
 
   app "Nightjar.app"
