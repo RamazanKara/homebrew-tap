@@ -1,6 +1,6 @@
 cask "nightjar" do
-  version "7.9.1"
-  sha256 "58a740f39b4cf0ea4debc6a69f3d15cdb1e6ac0d839db1d3e0bf5539ff2fea7a"
+  version "7.9.2"
+  sha256 "7957501cf55d56845df4aeb852051777805ba6cc1fe0584c489f7b8dead184bc"
 
   url "https://github.com/RamazanKara/nightjar/releases/download/v#{version}/nightjar-desktop-#{version}-macos-universal.dmg"
   name "Nightjar"
