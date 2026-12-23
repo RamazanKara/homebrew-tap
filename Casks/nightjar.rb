@@ -1,6 +1,6 @@
 cask "nightjar" do
-  version "8.0.1"
-  sha256 "8ae11fc165df7a62e48ab2b56f300bc1550f5d0a6dcf048c1a8e8959edba283a"
+  version "8.1.0"
+  sha256 "96df70c61c9007e4e464dc9f3dbc9554f72f1aad14dad35c313e69e3620916a7"
 
   url "https://github.com/RamazanKara/nightjar/releases/download/v#{version}/nightjar-desktop-#{version}-macos-universal.dmg"
   name "Nightjar"
@@ -36,7 +36,7 @@ cask "nightjar" do
 
   caveats <<~EOS
     Nightjar is ad-hoc signed and not notarized by Apple.
-    If macOS Gatekeeper blocks launch, install with `--no-quarantine` or run:
-      xattr -dr com.apple.quarantine "/Applications/Nightjar.app"
+    If macOS blocks the first start, open Nightjar, close the warning, then choose
+    Open Anyway under System Settings > Privacy & Security and confirm.
   EOS
 end
