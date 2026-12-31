@@ -1,0 +1,36 @@
+cask "rubylight" do
+  version "8.3.0"
+  sha256 "253eb27ae166210beec6e43f3b30910da3b5bee4608d62711ddf7876fa359848"
+
+  url "https://github.com/RamazanKara/Rubylight/releases/download/v#{version}/rubylight-#{version}-macos-arm64.dmg"
+  name "Rubylight"
+  desc "Game streaming host for Nightjar and Moonlight"
+  homepage "https://github.com/RamazanKara/Rubylight"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  auto_updates true
+  depends_on arch: :arm64
+  depends_on macos: :ventura
+
+  app "Rubylight.app"
+
+  uninstall quit: "io.github.ramazankara.rubylight"
+
+  # Homebrew also runs uninstall during upgrades and reinstalls. Keep Start at login.
+  zap launchctl: "io.github.ramazankara.rubylight",
+      trash:     [
+        "~/Library/Application Support/Rubylight",
+        "~/Library/Preferences/io.github.ramazankara.rubylight.plist",
+      ]
+
+  caveats <<~EOS
+    Open Rubylight from Applications.
+    Rubylight is signed by the project and has not been notarized by Apple.
+    If macOS cannot verify the app, choose Done. For a trusted download, go to
+    System Settings > Privacy & Security > Security, click Open Anyway and confirm.
+  EOS
+end
