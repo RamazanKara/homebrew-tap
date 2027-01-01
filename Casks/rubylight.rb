@@ -1,6 +1,6 @@
 cask "rubylight" do
-  version "8.3.0"
-  sha256 "253eb27ae166210beec6e43f3b30910da3b5bee4608d62711ddf7876fa359848"
+  version "8.3.1"
+  sha256 "f63f9b85dc0574da8993108a1f804a1640ec9d60b6724c1bcb5bf04767863b45"
 
   url "https://github.com/RamazanKara/Rubylight/releases/download/v#{version}/rubylight-#{version}-macos-arm64.dmg"
   name "Rubylight"
